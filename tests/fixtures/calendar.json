@@ -1,0 +1,38 @@
+{
+  "data": {
+    "records": {
+      "1405-09": [
+        {
+          "day": 24,
+          "price": {
+            "raw_price": 14660000,
+            "price_after_discount": 7330000,
+            "amount": 14660000,
+            "currency_name": "تومان",
+            "currency_short_form": "ت"
+          },
+          "raw_day_price": 14660000,
+          "is_instant": true,
+          "min_book_day": 1,
+          "is_peak": false,
+          "is_bookable": false
+        },
+        {
+          "day": 25,
+          "price": {
+            "raw_price": 14660000,
+            "price_after_discount": 7330000,
+            "amount": 14660000,
+            "currency_name": "تومان",
+            "currency_short_form": "ت"
+          },
+          "raw_day_price": 14660000,
+          "is_instant": true,
+          "min_book_day": 1,
+          "is_peak": false,
+          "is_bookable": true
+        }
+      ]
+    }
+  }
+}

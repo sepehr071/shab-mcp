@@ -1,0 +1,36 @@
+{
+  "regions": [
+    {
+      "id": "un",
+      "name": "شیراز",
+      "type": "city",
+      "type_label": "شهر",
+      "city": {
+        "id": null,
+        "name": null
+      },
+      "province": {
+        "id": "n",
+        "name": "فارس"
+      },
+      "houses_count": 202
+    }
+  ],
+  "near_regions": [
+    {
+      "id": "uq",
+      "name": "صفاشهر",
+      "type": "city",
+      "type_label": "شهر",
+      "city": {
+        "id": null,
+        "name": null
+      },
+      "province": {
+        "id": "n",
+        "name": "فارس"
+      },
+      "houses_count": 11
+    }
+  ]
+}
